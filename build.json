@@ -3,9 +3,9 @@
   "name": "OMEGA Playground",
   "environment": "production",
   "version": "0.0.5",
-  "timestamp": "2026-12-27T13:08:54.179Z",
-  "buildTime": "2026-12-27T13:08:54.179Z",
-  "cacheBreaker": 1798376934179,
+  "timestamp": "2026-12-28T07:36:36.339Z",
+  "buildTime": "2026-12-28T07:36:36.339Z",
+  "cacheBreaker": 1798443396339,
   "theme": "classy",
   "packages": {
     "@omega.js/web": "0.57.0",
@@ -17,10 +17,10 @@
     "user": "omegajs-dev",
     "name": "playground-omega"
   },
-  "commit": "243f30c",
+  "commit": "2ad0739",
   "assets": {
-    "js": "/assets/js/main-554EYBNW.js",
-    "css": "/assets/css/main-7da12285.css"
+    "js": "/assets/js/main-GUHTYNM7.js",
+    "css": "/assets/css/main-9c57d15d.css"
   },
   "firebase": {
     "apiKey": "AIzaSyDyiP9jWao8bjZML4uQr2gk0MdOEL_Umc8",

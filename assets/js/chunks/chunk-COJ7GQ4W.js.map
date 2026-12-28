@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../../../../../node_modules/@omega.js/web/core/js/libs/auth/somebody-else.js"],
+  "sourcesContent": ["// Who an answer finds on the page: another person can sign in while it is on its way.\nimport omega from '@omega.js/web/runtime';\n\n/**\n * Whether the person who asked is the one signed in now, for an answer that is drawn, opened or kept.\n * One who is still signing in is waited for: the page can show their saved account already, while\n * `omega.auth.user` is the person before.\n * @param {string|null} uid - who asked, null for nobody signed in\n * @returns {Promise<boolean>}\n */\nexport async function isStillHere(uid) {\n  return (await omega.auth.getUser()).uid === uid;\n}\n\n/**\n * Whether somebody else has signed in since, for work that ends the session once it is done. Nobody\n * at all is not: the session of a person whose account or sessions were just ended goes by itself.\n * One who is still signing in is waited for, since a sign-out would end their session already.\n * @param {string} uid - who asked\n * @returns {Promise<boolean>}\n */\nexport async function isSomebodyElse(uid) {\n  const user = await omega.auth.getUser();\n\n  return user.authenticated && user.uid !== uid;\n}\n"],
+  "mappings": "wCAUA,eAAsBA,EAAYC,EAAK,CACrC,OAAQ,MAAMC,EAAM,KAAK,QAAQ,GAAG,MAAQD,CAC9C,CASA,eAAsBE,EAAeF,EAAK,CACxC,IAAMG,EAAO,MAAMF,EAAM,KAAK,QAAQ,EAEtC,OAAOE,EAAK,eAAiBA,EAAK,MAAQH,CAC5C",
+  "names": ["isStillHere", "uid", "omega_default", "isSomebodyElse", "user"]
+}

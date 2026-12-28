@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["omega-boot:/home/runner/work/playground-omega/playground-omega/node_modules/@omega.js/web/core/js/pages/privacy.js"],
+  "sourcesContent": ["import { bootPage } from \"/home/runner/work/playground-omega/playground-omega/node_modules/@omega.js/web/runtime/boot.js\";\nimport mod from \"/home/runner/work/playground-omega/playground-omega/node_modules/@omega.js/web/core/js/pages/privacy.js\";\nbootPage(mod);"],
+  "mappings": "oRAEAA,EAASC,CAAG",
+  "names": ["bootPage", "document_default"]
+}

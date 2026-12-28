@@ -1,0 +1,2 @@
+import{c as i,e as m}from"./chunk-RB4BLVU5.js";var g=i((p,n)=>{var s=["log","info","warn","error","debug"];function a(c){return function(u){let o=`[${c}:${u}]`,r={tag:o};for(let t of s)Object.defineProperty(r,t,{get:()=>console[t].bind(console,o),enumerable:!0});return r}}n.exports={runtimeLogger:a}});var e=m(g());var l=(0,e.runtimeLogger)("@omega.js/client");var L=(0,e.runtimeLogger)("@omega.js/web");export{g as a,l as b,L as c};
+//# sourceMappingURL=chunk-SE3S7FNX.js.map

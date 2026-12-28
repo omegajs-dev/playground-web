@@ -1,0 +1,2 @@
+import{b as e}from"../../../../chunks/chunk-LK3ZNQAT.js";import{b as r}from"../../../../chunks/chunk-4VNMUX3F.js";import{w as o}from"../../../../chunks/chunk-F3HTO4QX.js";import"../../../../chunks/chunk-SE3S7FNX.js";import"../../../../chunks/chunk-E236XEKG.js";import"../../../../chunks/chunk-S4WOYMKB.js";import"../../../../chunks/chunk-RB4BLVU5.js";var t=async()=>{await o.dom.ready();let m=new e(o,"#cover-form");m.on("submit",()=>{m.showSuccess("Form submitted successfully!")})};r(t);
+//# sourceMappingURL=index-F7SJM7VV.js.map

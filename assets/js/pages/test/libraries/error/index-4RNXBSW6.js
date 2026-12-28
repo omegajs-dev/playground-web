@@ -1,0 +1,2 @@
+import{b as e}from"../../../../chunks/chunk-4VNMUX3F.js";import"../../../../chunks/chunk-F3HTO4QX.js";import"../../../../chunks/chunk-SE3S7FNX.js";import"../../../../chunks/chunk-E236XEKG.js";import"../../../../chunks/chunk-S4WOYMKB.js";import"../../../../chunks/chunk-RB4BLVU5.js";var t=({omega:o})=>{let r=document.getElementById("trigger-error");r&&r.addEventListener("click",()=>{o.auth.signInWithEmailAndPassword("invalid@example.com","wrongpassword")})};e(t);
+//# sourceMappingURL=index-4RNXBSW6.js.map

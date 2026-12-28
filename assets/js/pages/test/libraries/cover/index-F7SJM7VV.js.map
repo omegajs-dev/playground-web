@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../../../../../../../../node_modules/@omega.js/web/core/js/pages/test/libraries/cover/index.js", "omega-boot:/home/runner/work/playground-omega/playground-omega/node_modules/@omega.js/web/core/js/pages/test/libraries/cover/index.js"],
+  "sourcesContent": ["/**\n * Cover page example JavaScript\n */\n\n// Libraries\nimport { FormManager } from '@omega.js/client/modules/form-manager.js';\nimport omega from '@omega.js/web/runtime';\n\n// Module\nexport default async () => {\n  await omega.dom.ready();\n\n  const formManager = new FormManager(omega, '#cover-form');\n\n  // An example: it says that it was sent, and sends nothing\n  formManager.on('submit', () => {\n    formManager.showSuccess('Form submitted successfully!');\n  });\n};\n", "import { bootPage } from \"/home/runner/work/playground-omega/playground-omega/node_modules/@omega.js/web/runtime/boot.js\";\nimport mod from \"/home/runner/work/playground-omega/playground-omega/node_modules/@omega.js/web/core/js/pages/test/libraries/cover/index.js\";\nbootPage(mod);"],
+  "mappings": "+VASA,IAAOA,EAAQ,SAAY,CACzB,MAAMC,EAAM,IAAI,MAAM,EAEtB,IAAMC,EAAc,IAAIC,EAAYF,EAAO,aAAa,EAGxDC,EAAY,GAAG,SAAU,IAAM,CAC7BA,EAAY,YAAY,8BAA8B,CACxD,CAAC,CACH,EChBAE,EAASC,CAAG",
+  "names": ["cover_default", "omega_default", "formManager", "FormManager", "bootPage", "cover_default"]
+}
