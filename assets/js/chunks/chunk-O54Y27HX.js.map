@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../../../../../node_modules/@omega.js/web/core/js/libs/newest-only.js"],
+  "sourcesContent": ["/**\n * What a slow answer may still fill: nothing, once a newer one was asked for in its place.\n */\n\n/**\n * Tell the newest of several questions from the ones before it.\n * @returns {function(): (function(): boolean)} begins one, and answers whether it is still the newest\n */\nexport function newestOnly() {\n  let begun = 0;\n\n  return () => {\n    begun += 1;\n\n    const own = begun;\n\n    return () => own === begun;\n  };\n}\n\n/**\n * The same for what a dialog asks while it is open, the load of its record or its save: a close\n * ends the question too, so a slow answer never fills or closes the dialog of the next record.\n * @param {string} dialogId\n * @returns {function(): (function(): boolean)} begins one, and answers whether the dialog has stood open since\n */\nexport function newestOpening(dialogId) {\n  const begin = newestOnly();\n\n  return () => {\n    // The same listener each time, so the dialog has it once\n    document.getElementById(dialogId).addEventListener('hide.bs.modal', begin);\n\n    return begin();\n  };\n}\n"],
+  "mappings": "AAQO,SAASA,GAAa,CAC3B,IAAIC,EAAQ,EAEZ,MAAO,IAAM,CACXA,GAAS,EAET,IAAMC,EAAMD,EAEZ,MAAO,IAAMC,IAAQD,CACvB,CACF,CAQO,SAASE,EAAcC,EAAU,CACtC,IAAMC,EAAQL,EAAW,EAEzB,MAAO,KAEL,SAAS,eAAeI,CAAQ,EAAE,iBAAiB,gBAAiBC,CAAK,EAElEA,EAAM,EAEjB",
+  "names": ["newestOnly", "begun", "own", "newestOpening", "dialogId", "begin"]
+}

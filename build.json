@@ -1,0 +1,35 @@
+{
+  "brand": "playground",
+  "name": "OMEGA Playground",
+  "environment": "production",
+  "version": "0.0.5",
+  "timestamp": "2026-12-27T13:08:54.179Z",
+  "buildTime": "2026-12-27T13:08:54.179Z",
+  "cacheBreaker": 1798376934179,
+  "theme": "classy",
+  "packages": {
+    "@omega.js/web": "0.57.0",
+    "@omega.js/client": "0.57.0",
+    "firebase": "12.14.0",
+    "node": "24.24.0"
+  },
+  "repo": {
+    "user": "omegajs-dev",
+    "name": "playground-omega"
+  },
+  "commit": "243f30c",
+  "assets": {
+    "js": "/assets/js/main-554EYBNW.js",
+    "css": "/assets/css/main-7da12285.css"
+  },
+  "firebase": {
+    "apiKey": "AIzaSyDyiP9jWao8bjZML4uQr2gk0MdOEL_Umc8",
+    "authDomain": "playground.omegajs.dev",
+    "projectId": "omegajs-playground",
+    "storageBucket": "omegajs-playground.firebasestorage.app",
+    "messagingSenderId": "644778453321",
+    "appId": "1:644778453321:web:0d4f0f8774385a21671298",
+    "databaseURL": "https://omegajs-playground-default-rtdb.firebaseio.com",
+    "measurementId": "G-0SGDR7ZPJ9"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../../../../../node_modules/@omega.js/web/core/js/libs/auth/provider-name.js"],
+  "sourcesContent": ["/**\n * The one home of what a person reads for a way to sign in, by the id Firebase gives it: the\n * name its button carries, from the brand's own config (`auth.providers`), so every message\n * says what the button says.\n */\n\n// Libraries\nimport omega from '@omega.js/web/runtime';\n\n// The ways into an account that no config names: an account can hold one all the same\nconst OTHERS = {\n  password: 'Password',\n  phone: 'Phone',\n  'apple.com': 'Apple',\n  'microsoft.com': 'Microsoft',\n};\n\n/**\n * @param {string} id - Firebase's id (`google.com`)\n * @returns {string} The name, or the id itself when nothing names it\n */\nexport function providerName(id) {\n  const providers = Object.values(omega.config.auth?.providers || {});\n\n  return providers.find((provider) => provider.id === id)?.name || OTHERS[id] || id;\n}\n"],
+  "mappings": "mCAUA,IAAMA,EAAS,CACb,SAAU,WACV,MAAO,QACP,YAAa,QACb,gBAAiB,WACnB,EAMO,SAASC,EAAaC,EAAI,CAG/B,OAFkB,OAAO,OAAOC,EAAM,OAAO,MAAM,WAAa,CAAC,CAAC,EAEjD,KAAMC,GAAaA,EAAS,KAAOF,CAAE,GAAG,MAAQF,EAAOE,CAAE,GAAKA,CACjF",
+  "names": ["OTHERS", "providerName", "id", "omega_default", "provider"]
+}

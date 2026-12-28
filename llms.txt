@@ -1,0 +1,44 @@
+# OMEGA Playground
+
+> The live demo surface for the OMEGA stack: every framework, every integration, running for real on data nobody has to keep.
+
+See what OMEGA can do.
+Contact: support@playground.omegajs.dev
+
+## Pages
+- [OMEGA Playground: see what OMEGA can do](https://playground.omegajs.dev/): The live demo surface for the OMEGA stack: real builds, real sign-ins, real checkouts, on a brand nobody has to keep.
+- [About - OMEGA Playground](https://playground.omegajs.dev/about): Discover OMEGA Playground and learn what we're all about
+- [Alternatives - OMEGA Playground](https://playground.omegajs.dev/alternatives): Compare OMEGA Playground to popular alternatives. See why thousands of users choose OMEGA Playground over the competition.
+- [/alternatives/handrolled](https://playground.omegajs.dev/alternatives/handrolled)
+- [/alternatives/monolith-cloud](https://playground.omegajs.dev/alternatives/monolith-cloud)
+- [/alternatives/patchwork](https://playground.omegajs.dev/alternatives/patchwork)
+- [/alternatives/scaffold-io](https://playground.omegajs.dev/alternatives/scaffold-io)
+- [App Launcher - OMEGA Playground](https://playground.omegajs.dev/app): OMEGA Playground app launcher
+- [Blog - OMEGA Playground](https://playground.omegajs.dev/blog): Stay up to date with the latest OMEGA Playground news and best practices.
+- [Contact - OMEGA Playground](https://playground.omegajs.dev/contact): Contact OMEGA Playground if you need assistance with anything.
+- [Cookie Policy - OMEGA Playground](https://playground.omegajs.dev/cookies): This cookie policy has been compiled to better serve those who are concerned with how their personal information is being used online.
+- [Download - OMEGA Playground](https://playground.omegajs.dev/download): OMEGA Playground is free to use on Windows, Mac & Linux. Get started for free today!
+- [OMEGA Playground browser extension](https://playground.omegajs.dev/extension): The OMEGA Playground browser extension is free to use on Chrome, Firefox, Edge & Opera. Get started for free today!
+- [Feedback - OMEGA Playground](https://playground.omegajs.dev/feedback): Share your feedback and help us improve OMEGA Playground.
+- [Pricing - OMEGA Playground](https://playground.omegajs.dev/pricing): OMEGA Playground Premium plans grant you access to more features and support. Get started for free today!
+- [Privacy Policy - OMEGA Playground](https://playground.omegajs.dev/privacy): This privacy policy has been compiled to better serve those who are concerned with how their personal information is being used online.
+- [System Status - OMEGA Playground](https://playground.omegajs.dev/status): Check the current status and uptime of OMEGA Playground services. View real-time system health and incident reports.
+- [Team - OMEGA Playground](https://playground.omegajs.dev/team): Meet the team behind OMEGA Playground.
+- [Terms Of Service - OMEGA Playground](https://playground.omegajs.dev/terms): By accessing and using our products and services, you agree to comply with the Terms of Use listed here.
+- [Updates - OMEGA Playground](https://playground.omegajs.dev/updates): View release notes and version history for OMEGA Playground. Stay up to date with the latest features and improvements.
+
+## Social
+- [Github](https://github.com/omegajs-dev): OMEGA Playground on Github.
+- [Twitter](https://twitter.com/itwcreativeworks): OMEGA Playground on Twitter.
+- [Youtube](https://youtube.com/@itwcreativeworks): OMEGA Playground on Youtube.
+- [Instagram](https://instagram.com/itwcreativeworks): OMEGA Playground on Instagram.
+- [Facebook](https://facebook.com/itwcreativeworks): OMEGA Playground on Facebook.
+- [Linkedin](https://linkedin.com/in/itwcreativeworks): OMEGA Playground on Linkedin.
+- [Discord](https://discord.gg/itwcreativeworks): OMEGA Playground on Discord.
+
+## Downloads
+- [OMEGA Playground for Mac (dmg)](https://github.com/omegajs-dev/playground-releases/releases/latest/download/OMEGA-Playground-mac-dmg.dmg): Download the OMEGA Playground desktop app for Mac.
+- [OMEGA Playground for Windows (nsis)](https://github.com/omegajs-dev/playground-releases/releases/latest/download/OMEGA-Playground-windows-nsis.exe): Download the OMEGA Playground desktop app for Windows.
+- [OMEGA Playground for Linux (deb)](https://github.com/omegajs-dev/playground-releases/releases/latest/download/OMEGA-Playground-linux-deb.deb): Download the OMEGA Playground desktop app for Linux.
+- [OMEGA Playground for Linux (appimage)](https://github.com/omegajs-dev/playground-releases/releases/latest/download/OMEGA-Playground-linux-appimage.AppImage): Download the OMEGA Playground desktop app for Linux.
+- [OMEGA Playground for Linux (snap)](https://snapcraft.io/playground): Download the OMEGA Playground desktop app for Linux.

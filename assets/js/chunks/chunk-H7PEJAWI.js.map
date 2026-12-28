@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../../../../../node_modules/@omega.js/client/dist/modules/shown-link.js"],
+  "sourcesContent": ["/**\n * The ONE home of how a log names a link: up to its `?` or `#`. What stands behind\n * can be a sign-in token, or a secret of a brand's own links under any name.\n */\n\n// Two letters or more before the colon: `C:\\app#1` is a folder on Windows\nconst LINK = /^[a-z][a-z0-9+.-]+:/i;\n\n/**\n * A link as a log may name it.\n * @param {string} text - a link, or one part of an app's start line\n * @returns {string} the link up to its `?` or `#`, any other text unchanged\n */\nexport function shownLink(text) {\n  return LINK.test(text) ? text.split(/[?#]/, 1)[0] : text;\n}\n"],
+  "mappings": "AAMA,IAAMA,EAAO,uBAON,SAASC,EAAUC,EAAM,CAC9B,OAAOF,EAAK,KAAKE,CAAI,EAAIA,EAAK,MAAM,OAAQ,CAAC,EAAE,CAAC,EAAIA,CACtD",
+  "names": ["LINK", "shownLink", "text"]
+}

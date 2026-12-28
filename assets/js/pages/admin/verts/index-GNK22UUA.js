@@ -1,0 +1,39 @@
+import{a as L}from"../../../chunks/chunk-2UNOWD57.js";import{a as k}from"../../../chunks/chunk-O54Y27HX.js";import{a as E}from"../../../chunks/chunk-HN47OF53.js";import{b as $}from"../../../chunks/chunk-OCI2CMAQ.js";import{r as a}from"../../../chunks/chunk-36I6G5T3.js";import"../../../chunks/chunk-GUCTIQEW.js";import"../../../chunks/chunk-62WNAX6Q.js";import"../../../chunks/chunk-EI6B6FHA.js";import"../../../chunks/chunk-E236XEKG.js";import"../../../chunks/chunk-S4WOYMKB.js";import"../../../chunks/chunk-RB4BLVU5.js";var c=null,p=null,i=[],U=k(),x=()=>new Promise(async function(e){await a.dom.ready();let{authenticated:t}=await a.auth.getUser();return t&&(D(),b()),e()});function D(){let e=document.getElementById("btn-refresh-verts");e&&e.addEventListener("click",()=>b());let t=document.getElementById("btn-new-vert");t&&t.addEventListener("click",()=>B(null))}async function b(){let e=U();A();try{let t=new URL(`${a.getApiUrl()}/omega/verts`);t.searchParams.set("limit",100);let n=await a.request(t.toString(),{method:"GET",timeout:3e4,tries:1,log:!0});if(!e())return;if(i=Array.isArray(n?.verts)?n.verts:[],h(),i.length===0){v("No verts yet");return}y()}catch(t){console.error("Failed to load verts:",t),e()&&v(`Failed to load verts: ${t.message||"Unknown error"}`)}}function h(){let e=i.filter(t=>t.enabled!==!1).length;f("stat-total-verts",i.length),f("stat-enabled-verts",e),f("stat-disabled-verts",i.length-e)}function f(e,t){let n=document.getElementById(e);n&&(n.textContent=String(t))}function y(){let e=document.getElementById("verts-loading"),t=document.getElementById("verts-empty"),n=document.getElementById("verts-table"),s=document.getElementById("verts-tbody"),l=document.getElementById("verts-footer"),d=document.getElementById("verts-count");e&&e.classList.add("d-none"),t&&t.classList.add("d-none"),n&&n.classList.remove("d-none"),l&&l.classList.remove("d-none"),s&&(s.innerHTML=""),i.forEach(m=>{s.appendChild(T(m))}),d&&(d.textContent=`${i.length} vert${i.length!==1?"s":""} in inventory`)}function T(e){let t=a.utilities.escapeHTML,n=e.enabled!==!1,s="\u2014";try{s=new URL(e.link).host}catch{s=e.link||"\u2014"}let l=[].concat(e.targeting?.sites||[],e.targeting?.categories||[],e.targeting?.keywords||[]).filter(Boolean),d=l.slice(0,3).map(r=>`<span class="omega-chip">${t(String(r))}</span>`).join(" "),m=l.length>3?` <span class="text-muted small">+${l.length-3}</span>`:"",w=e.whitelist?.length||e.blacklist?.length?`<div class="text-muted mt-1" style="font-size: 0.7rem;">WL ${e.whitelist?.length||0} \xB7 BL ${e.blacklist?.length||0}</div>`:"",S=l.length?`${d}${m}${w}`:`<span class="text-muted small">\u2014</span>${w}`,F=n?'<span class="omega-status"><span class="omega-dot omega-dot--ok"></span>Enabled</span>':'<span class="omega-status"><span class="omega-dot"></span>Disabled</span>',g=document.createElement("tr");return g.innerHTML=`
+    <td>
+      <div class="d-flex align-items-center gap-2">
+        <span class="omega-icon-chip omega-icon-chip--neutral"><i class="fa-solid fa-rectangle-list fa-sm"></i></span>
+        <div class="min-w-0">
+          <div class="text-truncate fw-semibold" style="max-width: 220px;">${t(e.title||"Untitled")}</div>
+          <div class="font-monospace text-muted text-truncate" style="max-width: 220px; font-size: 0.7rem;">${t(e.id||"")}</div>
+        </div>
+      </div>
+    </td>
+    <td class="text-muted small">${t(s)}</td>
+    <td>${S}</td>
+    <td class="text-muted small">${t(String(e.weight||1))}</td>
+    <td>${F}</td>
+    <td>
+      <div class="dropdown">
+        <button class="omega-iconbtn" type="button" data-bs-toggle="dropdown" aria-label="Vert actions">
+          <i class="fa-solid fa-ellipsis-vertical fa-sm"></i>
+        </button>
+        <ul class="dropdown-menu dropdown-menu-end">
+          <li><a class="dropdown-item small btn-edit-vert" href="#">
+            <i class="fa-solid fa-pen fa-sm me-2"></i>
+            Edit vert
+          </a></li>
+          <li><a class="dropdown-item small btn-toggle-vert" href="#">
+            ${n?'<i class="fa-solid fa-toggle-off fa-sm me-2"></i> Disable vert':'<i class="fa-solid fa-toggle-on fa-sm me-2"></i> Enable vert'}
+          </a></li>
+          <li><hr class="dropdown-divider"></li>
+          <li><a class="dropdown-item small text-danger btn-delete-vert" href="#">
+            <i class="fa-solid fa-trash fa-sm me-2"></i>
+            Delete vert
+          </a></li>
+        </ul>
+      </div>
+    </td>
+  `,g.querySelector(".btn-edit-vert").addEventListener("click",r=>{r.preventDefault(),B(e)}),g.querySelector(".btn-toggle-vert").addEventListener("click",r=>{r.preventDefault(),q(e)}),g.querySelector(".btn-delete-vert").addEventListener("click",r=>{r.preventDefault(),j(e)}),g}function B(e){let t=document.getElementById("vert-editor-modal-label");t&&(t.textContent=e?"Edit vert":"New vert"),c?c.reset():C(),p=e?.id||null,o("vert-enabled",e?e.enabled!==!1:!0),o("vert-title",e?.title||""),o("vert-description",e?.description||""),o("vert-button",e?.button||""),o("vert-weight",e?.weight||1),o("vert-link",e?.link||""),o("vert-image",e?.image||""),o("vert-footer",e?.footer||""),o("vert-targeting-sites",(e?.targeting?.sites||[]).join(", ")),o("vert-targeting-categories",(e?.targeting?.categories||[]).join(", ")),o("vert-targeting-keywords",(e?.targeting?.keywords||[]).join(", ")),o("vert-whitelist",(e?.whitelist||[]).join(", ")),o("vert-blacklist",(e?.blacklist||[]).join(", ")),new bootstrap.Modal(document.getElementById("vert-editor-modal")).show()}function o(e,t){let n=document.getElementById(e);n&&(n.type==="checkbox"?n.checked=t===!0:n.value=t)}function C(){c=new E(a,"#vert-editor-form",{allowResubmit:!0,submittingText:"Saving..."});let e=L(c,"vert-editor-modal");c.$form.addEventListener("reset",()=>{p=null}),c.on("submit",async({data:t})=>{let n=t?.vert||{},s=p,l=e(),d={enabled:!!n.enabled,title:(n.title||"").trim(),description:(n.description||"").trim(),button:(n.button||"").trim(),link:(n.link||"").trim(),image:(n.image||"").trim(),footer:(n.footer||"").trim(),weight:parseInt(n.weight,10)||1,targeting:{sites:u(n.targeting?.sites),categories:u(n.targeting?.categories),keywords:u(n.targeting?.keywords)},whitelist:u(n.whitelist),blacklist:u(n.blacklist)};s&&(d.id=s);try{await a.request("/omega/verts",{method:s?"PUT":"POST",timeout:3e4,tries:1,log:!0,body:d}),l(),c.showSuccess(s?"Vert updated":"Vert created"),await b()}catch(m){console.error("Failed to save vert:",m),alert(`Failed to save vert: ${m.message||"Unknown error"}`)}})}function u(e){return String(e||"").split(",").map(t=>t.trim()).filter(Boolean)}async function q(e){let t=e.enabled===!1;try{await a.request("/omega/verts",{method:"PUT",timeout:3e4,tries:1,log:!0,body:{id:e.id,enabled:t}}),e.enabled=t,h(),y()}catch(n){console.error("Failed to update vert:",n),alert(`Failed to ${t?"enable":"disable"} vert: ${n.message||"Unknown error"}`)}}async function j(e){if(confirm(`Delete vert "${e.title||e.id}"?
+
+It will stop serving immediately and cannot be recovered.`))try{await a.request("/omega/verts",{method:"DELETE",timeout:3e4,tries:1,log:!0,body:{id:e.id}}),i=i.filter(t=>t.id!==e.id),h(),i.length===0?v("No verts yet"):y()}catch(t){console.error("Failed to delete vert:",t),alert(`Failed to delete vert: ${t.message||"Unknown error"}`)}}function A(){I();let e=document.getElementById("verts-loading");e&&e.classList.remove("d-none")}function v(e){I();let t=document.getElementById("verts-empty");t&&(t.classList.remove("d-none"),t.textContent=e||"No verts yet")}function I(){["verts-loading","verts-empty"].forEach(n=>{let s=document.getElementById(n);s&&s.classList.add("d-none")});let e=document.getElementById("verts-table"),t=document.getElementById("verts-footer");e&&e.classList.add("d-none"),t&&t.classList.add("d-none")}$(x);
+//# sourceMappingURL=index-GNK22UUA.js.map

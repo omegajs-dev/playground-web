@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../../../../../node_modules/@omega.js/client/dist/modules/site-path.js"],
+  "sourcesContent": ["/**\n * The ONE home of the return-path rule: whether a value is a path on this\n * site. @omega.js/backend refuses a connect's `returnUrl` with it, and\n * @omega.js/web's connections callback runs it again before navigating, since\n * that is the code that hands a value off the wire to `location`.\n */\n\n/**\n * Whether a value is a path on this site. Every shape that could name another\n * origin is out: an absolute URL, a protocol-relative `//host`, a backslash\n * (browsers read `/\\host` as `//host`), a `javascript:` scheme, and any\n * whitespace a parser might strip on the way to one of those. A query and a\n * hash are fine.\n *\n * @param {*} value - The candidate\n * @returns {boolean} True when it is a path on this site\n */\nexport function isSitePath(value) {\n  return typeof value === 'string'\n    && value.startsWith('/')\n    && !value.startsWith('//')\n    && !value.includes('\\\\')\n    && !/\\s/.test(value);\n}\n"],
+  "mappings": "AAiBO,SAASA,EAAWC,EAAO,CAChC,OAAO,OAAOA,GAAU,UACnBA,EAAM,WAAW,GAAG,GACpB,CAACA,EAAM,WAAW,IAAI,GACtB,CAACA,EAAM,SAAS,IAAI,GACpB,CAAC,KAAK,KAAKA,CAAK,CACvB",
+  "names": ["isSitePath", "value"]
+}

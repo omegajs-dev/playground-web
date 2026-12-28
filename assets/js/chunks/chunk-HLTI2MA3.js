@@ -1,0 +1,6 @@
+import{b as r}from"./chunk-YQKU3UDI.js";import{a as c}from"./chunk-HN47OF53.js";import{j as i,r as o}from"./chunk-36I6G5T3.js";import{a as u}from"./chunk-GUCTIQEW.js";var l=u("auth:delete"),d=`Are you absolutely sure you want to delete your account?
+
+This action CANNOT be undone.
+
+Type "DELETE" to confirm:`;async function w(n){if(await new Promise(t=>setTimeout(t,1)),prompt(d)!=="DELETE")throw new Error('Account deletion cancelled. You must type "DELETE" exactly to confirm.');let e=await o.request("/omega/user",{method:"DELETE",timeout:9e4,tries:2,body:{reason:n||"",confirmed:!0}});if(l.log("The backend answered:",e),!e.success)throw new Error(e.message||"Failed to delete account")}function T(n,{onRefused:e}={}){let t=new c(o,n,{allowResubmit:!1,warnOnUnsavedChanges:!1,submittingText:"Deleting account...",submittedText:"Account Deleted!"});return t.on("submit",async({data:m})=>{let{uid:s}=o.auth.user;try{await w(m.reason)}catch(a){throw await r(s)||e?.(a),a}await r(s)||(t.showSuccess("Your account has been successfully deleted. You will now be signed out."),await o.auth.signOut(),setTimeout(()=>{window.location.href=i("/")},1500))}),t}export{T as a};
+//# sourceMappingURL=chunk-HLTI2MA3.js.map

@@ -1,0 +1,2 @@
+import{c as l,e as u}from"./chunk-RB4BLVU5.js";var s=l((h,o)=>{function t(r){let e=r?.brand?.url||r?.url;if(typeof e!="string"||!e)return null;try{let n=new URL(e.includes("://")?e:`https://${e}`);return n.hostname.includes("%")?null:n}catch{return null}}function a(r){return t(r)?.hostname.toLowerCase()||""}function d(r){return t(r)?.pathname.replace(/\/+$/,"")||""}o.exports={resolvedBrandHost:a,resolvedBrandPath:d}});var c=u(s());export{c as a};
+//# sourceMappingURL=chunk-D2POHMN6.js.map
